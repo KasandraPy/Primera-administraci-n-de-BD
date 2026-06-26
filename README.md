@@ -1,4 +1,4 @@
-<h1 align="center">Primera Administración de bases de datos de sistema de registro estudiantil</h1>
+<h1 align="center">Primera Administración de bases de datos de sistema de registro Instituto Nacional de Usulután</h1>
  
 <p align="center">
   Bienvenido/a a la base de datos de registro estudiantil
